@@ -1,6 +1,6 @@
 # FinCore | Customer onboarding and KYC review
 
-FinCore is a Python portfolio project that takes a banking customer from registration through identity checks to a human KYC decision. It combines a **FastAPI** backend, a **Streamlit** portal and **local passport OCR**. No paid AI service or API key is required.
+FinCore is a Python portfolio project that takes a banking customer from registration through identity checks to a human KYC decision. It combines a **FastAPI** backend, a **Streamlit** portal and **local passport OCR**. 
 
 ![FinCore dashboard with synthetic customer applications](screenshots/stage4-dashboard.png)
 
