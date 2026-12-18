@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+streamlit
+sqlalchemy
+pydantic[email]>=2,<3
+rapidocr==3.10.1
+onnxruntime
+pycountry
+Pillow
+numpy
+PyMuPDF
+requests
+pytest
+httpx
+python-multipart
